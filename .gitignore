@@ -1,0 +1,72 @@
+# Private data
+/00.Data/
+**/DRIVE-DONTSHARE/
+
+# Generated outputs and results
+**/output/
+**/outputs/
+**/result/
+**/results/
+**/hasil/
+**/plot/
+**/plots/
+**/logs/
+**/checkpoints/
+**/ckpt/
+
+# Datasets and archives
+*.zip
+*.rar
+*.7z
+
+# Python and Jupyter
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Model artifacts
+*.ckpt
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.sqlite
+*.db
+
+# Compiled binaries and build files
+*.exe
+*.dll
+*.so
+*.dylib
+*.obj
+*.o
+*.a
+*.mod
+build/
+dist/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+
+# Logs, caches, and OS files
+*.log
+*.check_cache
+.DS_Store
+Thumbs.db
+desktop.ini
